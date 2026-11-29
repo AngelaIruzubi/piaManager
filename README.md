@@ -10,7 +10,7 @@ Nace de mis dos años como educadora social. En los centros, los PAI suelen vivi
 
 **Angular 21 · Node.js 24 + Express 5 · TypeScript · PostgreSQL 16 · Docker · GitHub Actions**
 
-**🔗 Demo en vivo: https://piamanager.vercel.app** · usuarios de prueba en [Usuarios de demo](#usuarios-de-demo)
+**⏸️ Demo pausada temporalmente.** El servidor está apagado para no generar costes; se vuelve a levantar con Terraform en unos minutos (ver [Despliegue](#despliegue)). Mientras tanto, puedes probarla en local con Docker: [Puesta en marcha](#puesta-en-marcha).
 
 ---
 
