@@ -71,7 +71,7 @@ jobs:
       # Los PRs de Dependabot no tienen acceso a los secretos: sin token, el análisis se salta en lugar de fallar
       - name: Analizar con SonarQube Cloud
         if: env.SONAR_TOKEN != ''
-        uses: SonarSource/sonarqube-scan-action@v8
+        uses: SonarSource/sonarqube-scan-action@v9
 
   frontend:
     name: Frontend — Build de producción
